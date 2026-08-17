@@ -81,7 +81,7 @@ function App() {
           <h3>Caramelo: A Saga do Bolo de Rolo Dourado</h3>
 
           <img
-            src="/caramelo.png"
+            src={`${import.meta.env.BASE_URL}caramelo.png`}
             alt="Tela inicial do jogo Caramelo"
             className="imagem-projeto"
           />
@@ -108,7 +108,7 @@ function App() {
           <h3>OportuCin</h3>
 
           <img
-            src="/oportucin.png"
+            src={`${import.meta.env.BASE_URL}oportucin.png`}
             alt="Protótipo do OportuCin"
             className="imagem-celular"
           />
@@ -141,7 +141,7 @@ function App() {
           <h3>IWannaMakeIt</h3>
 
           <img
-            src="/iwannamakeit.png"
+            src={`${import.meta.env.BASE_URL}iwannamakeit.png`}
             alt="Interface do aplicativo IWannaMakeIt"
             className="imagem-celular"
           />
